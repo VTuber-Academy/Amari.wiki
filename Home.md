@@ -1,7 +1,5 @@
 <div align="center">
 
-###### ✨ Empowering Communities, Inspiring Connections ✨
-
 # Amari Wiki
 
 [![VTuber Academy](https://dcbadge.vercel.app/api/server/vta)](https://discord.gg/vta)
@@ -16,4 +14,4 @@ Thank you for taking interest in developing with Amari! As you know, "Amari is a
 - Cog like "Modules" system
 - ... More to come! (lol)
 
-###### Amari is a project of [VTuber Academy](https://github.com/VTuber-Academy) 💖
+# Amari is a project of [VTuber Academy](https://github.com/VTuber-Academy) 💖
