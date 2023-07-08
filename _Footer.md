@@ -1,0 +1,1 @@
+### Amari is a project of [VTuber Academy](https://github.com/VTuber-Academy) 💖
