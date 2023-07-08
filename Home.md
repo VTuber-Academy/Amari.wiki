@@ -12,4 +12,6 @@ Thank you for taking interest in developing with Amari! As you know, "Amari is a
 
 ## Key Features
 - Cog like "Modules" system
-- ... More to come! (lol)
+- Database Integration
+- Secure Logging
+- Simply Project Structure
