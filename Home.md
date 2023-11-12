@@ -1,17 +1,7 @@
-<div align="center">
 
-# Amari Wiki
+<div align=center>
+<img src="https://github.com/VTuber-Academy/Amari/assets/77004524/cc90bd0e-88b7-4b13-9c6b-e535f1fcf176" width=1100 />
 
-[![VTuber Academy](https://dcbadge.vercel.app/api/server/vta)](https://discord.gg/vta)
+[![VTuber Academy](https://dcbadge.vercel.app/api/server/vta)](https://discord.gg/vta) [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=VTuber-Academy_Amari&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=VTuber-Academy_Amari) ![Uptime Robot status](https://img.shields.io/uptimerobot/status/m795150097-736df5d7df9d0b418c13515a?style=for-the-badge&label=VTA%20Bot%20Status)
 
 </div>
-
-## Description
-
-Thank you for taking interest in developing with Amari! As you know, "Amari is a versatile Discord bot designed to enhance the VTA (VTuber Academy) community by facilitating efficient back-end operations and promoting engaging interactions". This means that not every module will make it into the main repository if it is not helpful for the VTA Discord Server, but we do have a [spot for you folks aswell!](https://github.com/VTuber-Academy/Amari/discussions/categories/custom-modules)
-
-## Key Features
-- Cog like "Modules" system
-- Database Integration
-- Secure Logging
-- Simply Project Structure
