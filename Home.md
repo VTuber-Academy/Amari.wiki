@@ -37,3 +37,19 @@ pnpm watch:start
 ```diff
 -Warning! Do not use this command during production, use [`pnpm build` then `pnpm start`] or `pnpm dev` instead!
 ```
+
+## Creating your own plugins
+It is fairly simple! Create a folder inside `src/` and make a manifest.json that has the following keys:
+```json
+{
+        "Name": "Name of your plugin",
+	"Description": "Description of your plugin, can be anything really",
+	"Version": 1.0,
+	"configurationProfiles": {
+		"development": {},
+		"production": {}
+	}
+}
+```
+
+`configurationProfiles` sets up config.json in the plugin folder based on the `NODE_ENV` in `.env` file. This is handled by the core plugin! To type-safe the json files, create a `config.json` in your plugin folder with one of the configurationProfiles
