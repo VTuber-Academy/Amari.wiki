@@ -53,3 +53,9 @@ It is fairly simple! Create a folder inside `src/` and make a manifest.json that
 ```
 
 `configurationProfiles` sets up config.json in the plugin folder based on the `NODE_ENV` in `.env` file. This is handled by the core plugin! To type-safe the json files, create a `config.json` in your plugin folder with one of the configurationProfiles
+
+## Contribution
+Mieko Hikari has never contributed on github before so Mieko Hikari is not sure how it works, just make sure to submit an Issue first 👍
+
+## Help
+Feel free to contact @miekohikari or @mieneko on discord 💗
