@@ -34,4 +34,6 @@ EdenAI="<your Eden AI key>"
 pnpm watch:start
 ```
 
-**warning!** Do not use this command during production, use `pnpm build` then `pnpm start` or `pnpm dev` instead!
+```diff
+-Warning! Do not use this command during production, use [`pnpm build` then `pnpm start`] or `pnpm dev` instead!
+```
