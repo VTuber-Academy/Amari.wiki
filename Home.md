@@ -8,3 +8,30 @@
 
 ## About
 The Amari project is a [Node.js](https://nodejs.org) project that uses the [Sapphire Framework](https://www.sapphirejs.dev/) to power the `VTA Bot` used in the [community](https://discord.gg/vta)!
+
+## Installation
+1. Run this series of commands:
+```bash
+git clone https://github.com/VTuber-Academy/Amari.git
+cd Amari
+pnpm install
+```
+2. Create a `.env` file inside the `src/` folder and replace the angle brackets with your sensitive information:
+```env
+DISCORD_TOKEN="<your token here>"
+OWNER="<your discord id here, example: 611082638094106635>"
+
+MongoDB_URL="<your mongodb connection string>"
+MongoDB_Name="<database to use>"
+
+NODE_ENV="<can be either 'production' or 'development'>"
+
+EdenAI="<your Eden AI key>"
+```
+3. Inside each folder in `/src`, modify the `manifest.json` to your needs to prove the bot to be functional. (except core)
+4. Once the bot is fully configured, run the following commands:
+```bash
+pnpm watch:start
+```
+
+**warning!** Do not use this command during production, use `pnpm build` then `pnpm start` or `pnpm dev` instead!
