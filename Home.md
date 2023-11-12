@@ -7,3 +7,4 @@
 </div>
 
 ## About
+The Amari project is a [Node.js](https://nodejs.org) project that uses the [Sapphire Framework](https://www.sapphirejs.dev/) to power the `VTA Bot` used in the [community](https://discord.gg/vta)!
