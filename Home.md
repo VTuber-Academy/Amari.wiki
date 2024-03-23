@@ -14,7 +14,7 @@ The Amari project is a [Node.js](https://nodejs.org) project that uses the [Sapp
 ```bash
 git clone https://github.com/VTuber-Academy/Amari.git
 cd Amari
-pnpm install
+yarn install
 ```
 2. Create a `.env` file inside the `src/` folder and replace the angle brackets with your sensitive information:
 ```env
@@ -31,7 +31,7 @@ EdenAI="<your Eden AI key>"
 3. Inside each folder in `/src`, modify the `manifest.json` to your needs to prove the bot to be functional. (except core)
 4. Once the bot is fully configured, run the following commands:
 ```bash
-pnpm watch:start
+yarn watch:start
 ```
 
 ```diff
